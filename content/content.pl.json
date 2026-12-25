@@ -432,7 +432,7 @@
       "category": "dark",
       "title": "Makiawelizm",
       "original": "Machiavellianism",
-      "evidence": 3,
+      "evidence": 2,
       "definition": "Strategiczne traktowanie ludzi jak środka: zimna kalkulacja, gotowość do manipulacji dla osiągnięcia celu.",
       "manifestations": [
         "Planowanie z wyprzedzeniem, długa gra, cierpliwość",
@@ -443,7 +443,7 @@
       "example": "Kolega popiera cię na naradzie nie dlatego, że się zgadza, tylko dlatego, że za miesiąc będzie potrzebował twojego głosu. I naprawdę pamięta o tym po miesiącu.",
       "commonMistake": "To nie to samo co bycie strategicznym czy ambitnym. Kluczowa różnica to obojętność wobec tego, czym płacą za to inni.",
       "figures": [],
-      "evidenceNote": "Cecha mierzona stabilnie, z całej triady najsilniej związana z długofalowym planowaniem szkody.",
+      "evidenceNote": "Cechę bada się od dawna i szeroko, ale metaanalizy z 2017 i 2018 roku podają w wątpliwość, czy wystarczająco różni się od psychopatii.",
       "related": ["narc", "psycho"],
       "sources": [
         {
@@ -720,7 +720,7 @@
       "title": "Asertywny",
       "original": "Assertive",
       "evidence": 3,
-      "definition": "Mówić wprost o swojej potrzebie, nie naruszając cudzych granic. Najskuteczniejszy i najrzadszy styl.",
+      "definition": "Mówić wprost o swojej potrzebie, nie naruszając cudzych granic.",
       "manifestations": [
         "Mówi od siebie: „to dla mnie ważne”, a nie „ty zawsze”",
         "Nazywa konkretne zachowanie, a nie charakter człowieka",
@@ -730,7 +730,7 @@
       "example": "„Kiedy przesuwasz spotkanie na godzinę przed nim, nie zdążę przestawić dnia. Potrzebuję uprzedzenia przynajmniej dzień wcześniej”. Bez oskarżenia i bez przepraszania za samą prośbę.",
       "commonMistake": "Asertywność często myli się z naciskiem albo twardością. Kluczowa cecha jest odwrotna: zostawia drugiej osobie prawo do odmowy.",
       "figures": [],
-      "evidenceNote": "Trening asertywności to jedna z najlepiej sprawdzonych metod behawioralnych.",
+      "evidenceNote": "Trening asertywności ma znaczące zaplecze badawcze i stosuje się go przy różnych problemach klinicznych, ale w ostatnich latach bada się go znacznie rzadziej.",
       "related": ["passive", "aggr"],
       "sources": [
         {
@@ -894,15 +894,15 @@
       "title": "Czterej jeźdźcy",
       "original": "Four Horsemen (Gottman)",
       "evidence": 3,
-      "definition": "Cztery sposoby prowadzenia konfliktu, które najlepiej przewidują rozpad związku: krytyka, pogarda, obrona, wycofanie.",
+      "definition": "Cztery sposoby prowadzenia konfliktu, które wiąże się z rozpadem związku: krytyka, pogarda, obrona, wycofanie.",
       "manifestations": [
         "Krytyka — atak na osobę zamiast skargi na działanie",
-        "Pogarda — sarkazm, przewracanie oczami, poniżanie; najsilniejszy predyktor",
+        "Pogarda — sarkazm, przewracanie oczami, poniżanie; według Gottmana najsilniejszy predyktor",
         "Obrona — kontroskarżenie zamiast odpowiedzi",
         "Wycofanie — wyjście z kontaktu, kamienny mur"
       ],
       "example": "„Znowu zapomniałeś” przeradza się w „ty w ogóle o niczym nie myślisz”, dalej „a ty sama wczoraj”, a kończy się tym, że jedno milczy wpatrzone w telefon, a drugie mówi do ściany.",
-      "commonMistake": "Kłótnie same w sobie nie niszczą związków. Gottman pokazywał, że rozpad przewiduje nie obecność konfliktu, lecz sposób jego prowadzenia — a przede wszystkim pogarda.",
+      "commonMistake": "Kłótnie same w sobie nie niszczą związków. Według obserwacji Gottmana z rozpadem wiąże się nie obecność konfliktu, lecz sposób jego prowadzenia — a przede wszystkim pogarda.",
       "figures": [
         {
           "value": "4",
@@ -910,10 +910,10 @@
         },
         {
           "value": "pogarda",
-          "label": "najsilniejszy predyktor z czterech"
+          "label": "najsilniejszy predyktor z czterech według Gottmana"
         }
       ],
-      "evidenceNote": "Zbudowane na długich obserwacjach realnych par. Trafność pojedynczych prognoz krytykowano, ale sam zestaw wzorców się potwierdza.",
+      "evidenceNote": "Zbudowane na długich obserwacjach realnych par. Sam zestaw wzorców się potwierdza, ale trafność prognoz rozwodu gwałtownie spada, gdy sprawdza się je na nowych danych.",
       "related": ["stonewall", "aggr"],
       "sources": [
         {
@@ -990,17 +990,17 @@
       "title": "Wstyd i poczucie winy",
       "original": "Shame / Guilt",
       "evidence": 3,
-      "definition": "Dwie z zewnątrz podobne emocje o przeciwnych skutkach: wina dotyczy czynu, wstyd — siebie samego.",
+      "definition": "Dwie z zewnątrz podobne emocje, które często prowadzą do różnych działań: wina dotyczy czynu, wstyd — siebie samego.",
       "manifestations": [
         "Wina: „zrobiłem złą rzecz” — prowadzi do naprawy",
-        "Wstyd: „jestem złym człowiekiem” — prowadzi do ucieczki, ukrywania, obrony",
+        "Wstyd: „jestem złym człowiekiem” — może prowadzić do ucieczki, ukrywania, obrony",
         "Wstyd silniej wiąże się z agresją w odpowiedzi na krytykę",
         "Wina zakłada empatię, wstyd częściej ją blokuje"
       ],
       "example": "Dziecku, które stłukło wazon, mówi się „jesteś niezdara” zamiast „wazon się stłukł, posprzątajmy”. Pierwsze buduje wstyd i chęć ukrycia następnego błędu. Drugie zostawia możliwość naprawienia go.",
-      "commonMistake": "Wstyd bywa uważany za użyteczne narzędzie wychowania i samodyscypliny. Dane mówią coś przeciwnego: prawie nie zmienia zachowania na lepsze, za to niezawodnie uczy ukrywania.",
+      "commonMistake": "Wstyd uważa się albo za użyteczne narzędzie wychowania, albo za coś wyłącznie niszczącego. Dane są bardziej złożone: gdy błąd da się naprawić, wstyd też do tego skłania, a gdy naprawić go trudno — raczej od tego odwodzi.",
       "figures": [],
-      "evidenceNote": "Rozróżnienie potwierdzone dużą liczbą badań June Tangney i współpracowników.",
+      "evidenceNote": "Rozróżnienie potwierdzone dużą liczbą badań June Tangney i współpracowników. Skutki wstydu są mniej jednoznaczne: według metaanalizy 90 prób zależą od tego, czy błąd da się naprawić.",
       "related": ["regul", "narc"],
       "sources": [
         {
@@ -1173,7 +1173,7 @@
       "category": "stress",
       "title": "Wypalenie zawodowe",
       "original": "Burnout",
-      "evidence": 3,
+      "evidence": 2,
       "definition": "Stan wyczerpania wskutek przewlekłego stresu w pracy, złożony z trzech składników: zmęczenie, cynizm, poczucie nieskuteczności.",
       "manifestations": [
         "Wyczerpanie, które nie mija po weekendzie",
@@ -1189,7 +1189,7 @@
           "label": "składniki według modelu Maslach"
         }
       ],
-      "evidenceNote": "Mierzone zwalidowanym narzędziem (MBI), ujęte w ICD-11 jako zjawisko zawodowe.",
+      "evidenceNote": "Mierzone kwestionariuszem MBI, ujęte w ICD-11 jako zjawisko zawodowe. Wciąż jednak trwa spór, czy to odrębny stan: wyczerpanie bardzo silnie pokrywa się z depresją.",
       "related": ["regul", "avoidance", "learned"],
       "sources": [
         {
@@ -1421,15 +1421,15 @@
       "title": "Prokrastynacja",
       "original": "Procrastination",
       "evidence": 3,
-      "definition": "Odkładanie nie z braku czasu czy dyscypliny, lecz z próby uniknięcia nieprzyjemnej emocji związanej z zadaniem.",
+      "definition": "Odkładanie zamierzonych działań mimo świadomości, że to zaszkodzi. Często to próba uniknięcia nieprzyjemnej emocji związanej z zadaniem.",
       "manifestations": [
         "Odkłada się dokładnie to, co budzi lęk, nudę albo strach przed porażką",
         "Ulga przychodzi natychmiast, więc zachowanie się utrwala",
-        "Powiązana z perfekcjonizmem: lepiej nie zacząć, niż zrobić niedoskonale",
-        "Najskuteczniej działa obniżenie emocjonalnej ceny pierwszego kroku, a nie zwiększenie nacisku"
+        "Powiązana z lękiem przed błędem, a nie z wysokimi standardami: lepiej nie zacząć, niż zrobić niedoskonale",
+        "Pomóc może mniejszy i mniej nieprzyjemny pierwszy krok, a nie większy nacisk"
       ],
       "example": "Człowiek przez trzy dni nie otwiera maila od klienta. Kiedy w końcu otwiera, okazuje się, że to podziękowanie. Odkładany był nie mail, lecz oczekiwanie czegoś złego.",
-      "commonMistake": "„To problem zarządzania czasem”. Plany i minutniki nie działają właśnie dlatego, że przyczyną nie jest organizacja czasu. Samokrytyka przy tym pogarsza sytuację, a współczucie dla siebie — poprawia.",
+      "commonMistake": "„To tylko problem zarządzania czasem”. Plany i minutniki mogą pomóc, ale same nie usuwają nieprzyjemnej emocji, przez którą odkłada się zadanie. Współczucie dla siebie wiąże się z mniejszą prokrastynacją, choć nie wiadomo jeszcze, co jest przyczyną, a co skutkiem.",
       "figures": [],
       "evidenceNote": "Rozumienie prokrastynacji jako regulacji emocji ma solidne wsparcie we współczesnych badaniach.",
       "related": ["avoidance", "multitask", "intr"],
@@ -1759,7 +1759,7 @@
       "paragraphs": [
         "<b>Lenistwo</b> to brak chęci do działania i nie towarzyszy mu napięcie.",
         "<b>Prokrastynacja</b> to odkładanie mimo obecnej chęci: człowiek chce zrobić, wie, że trzeba, i źle się czuje z tym, że nie robi.",
-        "Plany i minutniki nie działają właśnie dlatego, że przyczyną nie jest organizacja czasu, lecz próba uniknięcia nieprzyjemnej emocji związanej z zadaniem."
+        "Plany i minutniki mogą pomóc, ale same nie usuwają nieprzyjemnej emocji, przez którą odkłada się zadanie."
       ],
       "concepts": ["procrast", "learned"]
     }

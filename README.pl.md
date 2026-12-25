@@ -23,7 +23,7 @@ siły dowodów od 1 do 3, a artykuł wprost mówi, gdzie danych jest mało.
 | Odnośników do źródeł pierwotnych | 97 |
 | Języków | ukraiński, angielski, polski |
 
-Rozkład według siły dowodów: **33** pojęcia na mocnych podstawach, **13** częściowo
+Rozkład według siły dowodów: **31** pojęć na mocnych podstawach, **15** częściowo
 potwierdzonych, **2** na słabych podstawach.
 
 ## Stos technologiczny

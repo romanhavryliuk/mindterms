@@ -23,7 +23,7 @@ an evidence rating from 1 to 3, and the article says out loud where the data is 
 | Primary sources linked        | 97                         |
 | Languages                     | Ukrainian, English, Polish |
 
-Evidence ratings across the 48 concepts: **33** on solid ground, **13** partly
+Evidence ratings across the 48 concepts: **31** on solid ground, **15** partly
 supported, **2** on weak ground.
 
 ## Stack

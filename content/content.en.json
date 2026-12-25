@@ -432,7 +432,7 @@
       "category": "dark",
       "title": "Machiavellianism",
       "original": "Machiavellianism",
-      "evidence": 3,
+      "evidence": 2,
       "definition": "A strategic treatment of people as a means: cold calculation and a readiness to manipulate for the sake of a goal.",
       "manifestations": [
         "Planning ahead, playing a long game, patience",
@@ -443,7 +443,7 @@
       "example": "A colleague backs you in a meeting not because he agrees but because in a month he will need your vote. And he really does remember that a month later.",
       "commonMistake": "This is not the same as being strategic or ambitious. The key difference is indifference to what others pay for it.",
       "figures": [],
-      "evidenceNote": "A consistently measurable trait, the one in the triad most strongly linked to long-term planning of harm.",
+      "evidenceNote": "The trait has been studied long and widely, but meta-analyses from 2017 and 2018 question whether it is distinct enough from psychopathy.",
       "related": ["narc", "psycho"],
       "sources": [
         {
@@ -720,7 +720,7 @@
       "title": "Assertive",
       "original": "Assertive",
       "evidence": 3,
-      "definition": "Saying what you need directly without violating anyone else’s boundaries. The most effective style, and the rarest.",
+      "definition": "Saying what you need directly without violating anyone else’s boundaries.",
       "manifestations": [
         "Speaks from the self: “this matters to me”, not “you always”",
         "Names specific behaviour rather than the person’s character",
@@ -730,7 +730,7 @@
       "example": "“When you move a meeting an hour before it starts, I can’t rearrange my day in time. I need at least a day’s notice.” No accusation, and no apology for making the request.",
       "commonMistake": "Assertiveness is often confused with pushiness or harshness. The key sign is the opposite: it leaves the other person the right to refuse.",
       "figures": [],
-      "evidenceNote": "Assertiveness training is one of the best-tested behavioural methods.",
+      "evidenceNote": "Assertiveness training has a substantial body of research behind it and is used for a range of clinical problems, but it has been studied far less in recent years.",
       "related": ["passive", "aggr"],
       "sources": [
         {
@@ -894,15 +894,15 @@
       "title": "The Four Horsemen",
       "original": "Four Horsemen (Gottman)",
       "evidence": 3,
-      "definition": "Four ways of conducting a conflict that best predict the end of a relationship: criticism, contempt, defensiveness, withdrawal.",
+      "definition": "Four ways of conducting a conflict that are linked to the end of a relationship: criticism, contempt, defensiveness, withdrawal.",
       "manifestations": [
         "Criticism — attacking the person instead of complaining about the action",
-        "Contempt — sarcasm, eye-rolling, belittling; the strongest predictor",
+        "Contempt — sarcasm, eye-rolling, belittling; the strongest predictor, according to Gottman",
         "Defensiveness — counter-accusation instead of an answer",
         "Withdrawal — leaving the contact, a stone wall"
       ],
       "example": "“You forgot again” grows into “you never think about anything”, then “well, what about you yesterday”, and it ends with one person silent over their phone and the other talking at a wall.",
-      "commonMistake": "Arguments in themselves do not destroy relationships. Gottman showed that the break-up is predicted not by the presence of conflict but by the way it is conducted — and above all by contempt.",
+      "commonMistake": "Arguments in themselves do not destroy relationships. In Gottman’s observations, break-up is linked not to the presence of conflict but to the way it is conducted — and above all to contempt.",
       "figures": [
         {
           "value": "4",
@@ -910,10 +910,10 @@
         },
         {
           "value": "contempt",
-          "label": "the strongest predictor of the four"
+          "label": "the strongest predictor of the four, according to Gottman"
         }
       ],
-      "evidenceNote": "Built on long observations of real couples. The accuracy of individual predictions has been criticised, but the set of patterns itself holds up.",
+      "evidenceNote": "Built on long observations of real couples. The set of patterns itself holds up, but the accuracy of divorce predictions drops sharply when they are tested on new data.",
       "related": ["stonewall", "aggr"],
       "sources": [
         {
@@ -990,17 +990,17 @@
       "title": "Shame and guilt",
       "original": "Shame / Guilt",
       "evidence": 3,
-      "definition": "Two emotions that look alike from the outside and have opposite consequences: guilt is about the act, shame is about the self.",
+      "definition": "Two emotions that look alike from the outside but often lead to different actions: guilt is about the act, shame is about the self.",
       "manifestations": [
         "Guilt: “I did a bad thing” — leads to putting it right",
-        "Shame: “I am a bad person” — leads to flight, concealment, defence",
+        "Shame: “I am a bad person” — can lead to flight, concealment, defence",
         "Shame is more strongly linked to aggression in response to criticism",
         "Guilt presupposes empathy; shame more often blocks it"
       ],
       "example": "A child who has broken a vase is told “you’re clumsy” instead of “the vase is broken, let’s clear it up”. The first builds shame and a wish to hide the next mistake. The second leaves room to put it right.",
-      "commonMistake": "Shame is often thought of as a useful tool for upbringing and self-discipline. The data say otherwise: it barely changes behaviour for the better, while reliably teaching concealment.",
+      "commonMistake": "Shame is seen either as a useful tool for upbringing or as purely destructive. The data are more complicated: when a mistake can be put right, shame also pushes towards doing so; when it is hard to put right, shame tends to push away from it.",
       "figures": [],
-      "evidenceNote": "The distinction is supported by a large body of research by June Tangney and colleagues.",
+      "evidenceNote": "The distinction is supported by a large body of research by June Tangney and colleagues. The effects of shame are less clear-cut: a meta-analysis of 90 samples found that they depend on whether the mistake can be put right.",
       "related": ["regul", "narc"],
       "sources": [
         {
@@ -1173,7 +1173,7 @@
       "category": "stress",
       "title": "Burnout",
       "original": "Burnout",
-      "evidence": 3,
+      "evidence": 2,
       "definition": "A state of exhaustion from chronic workplace stress, made of three components: fatigue, cynicism, a sense of ineffectiveness.",
       "manifestations": [
         "Exhaustion that does not pass after a weekend",
@@ -1189,7 +1189,7 @@
           "label": "components in the Maslach model"
         }
       ],
-      "evidenceNote": "Measured with a validated instrument (the MBI) and included in ICD-11 as an occupational phenomenon.",
+      "evidenceNote": "Measured with the MBI questionnaire and included in ICD-11 as an occupational phenomenon. Whether it is a separate condition is still disputed: exhaustion overlaps very strongly with depression.",
       "related": ["regul", "avoidance", "learned"],
       "sources": [
         {
@@ -1421,15 +1421,15 @@
       "title": "Procrastination",
       "original": "Procrastination",
       "evidence": 3,
-      "definition": "Putting things off not from lack of time or discipline, but as an attempt to escape an unpleasant feeling attached to the task.",
+      "definition": "Putting off what you meant to do, knowing it will leave you worse off. Often an attempt to escape an unpleasant feeling attached to the task.",
       "manifestations": [
         "What gets postponed is exactly what provokes anxiety, boredom or fear of failure",
         "The relief is immediate, so the behaviour is reinforced",
-        "Linked to perfectionism: better not to start than to do it imperfectly",
-        "What works best is lowering the emotional cost of the first step, not raising the pressure"
+        "Linked to fear of mistakes, not to high standards: better not to start than to do it imperfectly",
+        "A smaller, less unpleasant first step may help, rather than more pressure"
       ],
       "example": "A person leaves a client’s email unopened for three days. When they finally open it, it turns out to be a thank-you note. What was postponed was not the email but the expectation of something bad.",
-      "commonMistake": "“It’s a time-management problem.” Plans and timers fail precisely because the cause is not the organisation of time. Self-criticism makes it worse, while self-compassion makes it better.",
+      "commonMistake": "“It’s just a time-management problem.” Plans and timers can help, but on their own they do not remove the unpleasant feeling that makes people put the task off. Self-compassion is linked to less procrastination, though which causes which is not yet clear.",
       "figures": [],
       "evidenceNote": "Understanding procrastination as emotion regulation has solid support in current research.",
       "related": ["avoidance", "multitask", "intr"],
@@ -1759,7 +1759,7 @@
       "paragraphs": [
         "<b>Laziness</b> is the absence of any wish to act, and it comes without tension.",
         "<b>Procrastination</b> is putting something off while the wish is there: the person wants to do it, knows it has to be done, and feels bad about not doing it.",
-        "Plans and timers fail precisely because the cause is not the organisation of time but an attempt to escape an unpleasant feeling the task provokes."
+        "Plans and timers can help, but on their own they do not remove the unpleasant feeling that makes people put the task off."
       ],
       "concepts": ["procrast", "learned"]
     }
