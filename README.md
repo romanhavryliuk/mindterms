@@ -20,10 +20,10 @@ an evidence rating from 1 to 3, and the article says out loud where the data is 
 | Topics                        | 12                         |
 | Collections by life situation | 6                          |
 | Commonly confused pairs       | 9                          |
-| Primary sources linked        | 97                         |
+| Primary sources linked        | 106                        |
 | Languages                     | Ukrainian, English, Polish |
 
-Evidence ratings across the 48 concepts: **31** on solid ground, **15** partly
+Evidence ratings across the 48 concepts: **30** on solid ground, **16** partly
 supported, **2** on weak ground.
 
 ## Stack

@@ -453,6 +453,14 @@
         {
           "title": "APA Dictionary: Machiavellianism",
           "url": "https://dictionary.apa.org/machiavellianism"
+        },
+        {
+          "title": "Muris et al. (2017). The malevolent side of human nature (meta-analysis)",
+          "url": "https://doi.org/10.1177/1745691616666070"
+        },
+        {
+          "title": "Vize et al. (2018). Differences among dark triad components (meta-analysis)",
+          "url": "https://doi.org/10.1037/per0000222"
         }
       ]
     },
@@ -893,7 +901,7 @@
       "category": "rel",
       "title": "Czterej jeźdźcy",
       "original": "Four Horsemen (Gottman)",
-      "evidence": 3,
+      "evidence": 2,
       "definition": "Cztery sposoby prowadzenia konfliktu, które wiąże się z rozpadem związku: krytyka, pogarda, obrona, wycofanie.",
       "manifestations": [
         "Krytyka — atak na osobę zamiast skargi na działanie",
@@ -913,7 +921,7 @@
           "label": "najsilniejszy predyktor z czterech według Gottmana"
         }
       ],
-      "evidenceNote": "Zbudowane na długich obserwacjach realnych par. Sam zestaw wzorców się potwierdza, ale trafność prognoz rozwodu gwałtownie spada, gdy sprawdza się je na nowych danych.",
+      "evidenceNote": "Negatywna komunikacja rzeczywiście wiąże się z rozstaniem, ale efekt jest niewielki. Brakuje niezależnych badań właśnie tej czwórki, a trafność prognoz rozwodu gwałtownie spada na nowych danych.",
       "related": ["stonewall", "aggr"],
       "sources": [
         {
@@ -923,6 +931,14 @@
         {
           "title": "Gottman & Silver. The Seven Principles for Making Marriage Work",
           "url": "https://openlibrary.org/works/OL1982054W"
+        },
+        {
+          "title": "Heyman & Slep (2001). The hazards of predicting divorce without crossvalidation",
+          "url": "https://doi.org/10.1111/j.1741-3737.2001.00473.x"
+        },
+        {
+          "title": "Kanter et al. (2022). Does couple communication predict later relationship quality and dissolution? (meta-analysis)",
+          "url": "https://doi.org/10.1111/jomf.12804"
         }
       ]
     },
@@ -1010,6 +1026,10 @@
         {
           "title": "Tangney, Stuewig & Mashek (2007). Moral emotions and behavior",
           "url": "https://doi.org/10.1146/annurev.psych.56.091103.070145"
+        },
+        {
+          "title": "Leach & Cidam (2015). When is shame linked to constructive approach orientation? (meta-analysis)",
+          "url": "https://doi.org/10.1037/pspa0000037"
         }
       ]
     },
@@ -1199,6 +1219,10 @@
         {
           "title": "WHO: wypalenie zawodowe w ICD-11",
           "url": "https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases"
+        },
+        {
+          "title": "Bianchi et al. (2021). Is burnout a depressive condition? (meta-analysis)",
+          "url": "https://doi.org/10.1177/2167702620979597"
         }
       ]
     },
@@ -1441,6 +1465,18 @@
         {
           "title": "Steel (2007). The nature of procrastination",
           "url": "https://doi.org/10.1037/0033-2909.133.1.65"
+        },
+        {
+          "title": "Rozental et al. (2018). Targeting procrastination using psychological treatments (meta-analysis)",
+          "url": "https://doi.org/10.3389/fpsyg.2018.01588"
+        },
+        {
+          "title": "Sirois, Molnar & Hirsch (2017). Procrastination and multidimensional perfectionism (meta-analysis)",
+          "url": "https://doi.org/10.1002/per.2098"
+        },
+        {
+          "title": "Sirois (2014). Procrastination and stress: the role of self-compassion",
+          "url": "https://doi.org/10.1080/15298868.2013.763404"
         }
       ]
     },
