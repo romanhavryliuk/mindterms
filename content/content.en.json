@@ -947,18 +947,18 @@
       "category": "rel",
       "title": "Stonewalling",
       "original": "Stonewalling",
-      "evidence": 3,
+      "evidence": 2,
       "definition": "A complete exit from interaction during a conflict: the person is physically present, but contact has ceased.",
       "manifestations": [
         "No response, an averted gaze, a stone face",
-        "Often a consequence of physiological overload rather than indifference",
+        "Can be a consequence of emotional overload rather than indifference",
         "The partner usually increases the pressure, which makes the overload worse",
-        "What works best is agreeing on a pause in advance, with a time to return"
+        "It may help to agree on a pause in advance, with a time to return"
       ],
       "example": "In the middle of a conversation the person falls silent and looks at the floor. From the inside it is not stubbornness: their pulse is over a hundred, and no sentence will assemble itself.",
       "commonMistake": "It is not always the silent treatment. Deliberate ignoring and overload look identical from the outside but call for opposite responses.",
       "figures": [],
-      "evidenceNote": "One of Gottman’s four patterns, with a described physiological basis.",
+      "evidenceNote": "Withdrawal in response to a partner’s pressure is well studied and linked to poorer relationships. The data on physiological overload as its cause are mixed.",
       "related": ["four", "avoidant"],
       "sources": [
         {
@@ -968,6 +968,18 @@
         {
           "title": "Eldridge & Christensen (2002). Demand-withdraw communication",
           "url": "https://doi.org/10.1017/CBO9780511500077.016"
+        },
+        {
+          "title": "Schrodt, Witt & Shimkowski (2014). The demand/withdraw pattern of interaction (meta-analysis)",
+          "url": "https://doi.org/10.1080/03637751.2013.813632"
+        },
+        {
+          "title": "Baucom et al. (2011). The language of demand/withdraw",
+          "url": "https://doi.org/10.1037/a0024064"
+        },
+        {
+          "title": "Morgan & Woodin (2026). Attachment insecurity, emotional flooding, and conflict behaviors",
+          "url": "https://doi.org/10.1111/jmft.70142"
         }
       ]
     },
@@ -1765,7 +1777,7 @@
       "paragraphs": [
         "<b>A pause</b> is announced: “I need twenty minutes, then we’ll come back to it.”",
         "<b>Stonewalling</b> is leaving without a word and without returning, after which the subject simply disappears.",
-        "Physiologically the two can look identical — the person is overwhelmed. The difference is whether there is an agreement to come back."
+        "Physiologically the two can look identical — the person may be overwhelmed. The difference is whether there is an agreement to come back."
       ],
       "concepts": ["stonewall", "avoidant"]
     },

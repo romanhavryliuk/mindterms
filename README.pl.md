@@ -20,10 +20,10 @@ siły dowodów od 1 do 3, a artykuł wprost mówi, gdzie danych jest mało.
 | Tematów | 12 |
 | Zestawów według sytuacji życiowej | 6 |
 | Par, które się myli | 9 |
-| Odnośników do źródeł pierwotnych | 106 |
+| Odnośników do źródeł pierwotnych | 109 |
 | Języków | ukraiński, angielski, polski |
 
-Rozkład według siły dowodów: **30** pojęć na mocnych podstawach, **16** częściowo
+Rozkład według siły dowodów: **29** pojęć na mocnych podstawach, **17** częściowo
 potwierdzonych, **2** na słabych podstawach.
 
 ## Stos technologiczny

@@ -947,18 +947,18 @@
       "category": "rel",
       "title": "Stonewalling",
       "original": "Stonewalling",
-      "evidence": 3,
+      "evidence": 2,
       "definition": "Całkowite wyjście z interakcji w trakcie konfliktu: człowiek jest fizycznie obecny, ale kontakt został przerwany.",
       "manifestations": [
         "Brak odpowiedzi, odwrócony wzrok, kamienna twarz",
-        "Często skutek przeciążenia fizjologicznego, a nie obojętności",
+        "Może być skutkiem przeciążenia emocjonalnego, a nie obojętności",
         "Partner zwykle zwiększa nacisk, co pogarsza przeciążenie",
-        "Najskuteczniej działa umówienie się na pauzę z góry, z czasem powrotu"
+        "Pomóc może umówienie się na pauzę z góry, z czasem powrotu"
       ],
       "example": "W środku rozmowy człowiek milknie i patrzy w podłogę. Od środka to nie upór: tętno powyżej stu i żadne zdanie się po prostu nie układa.",
       "commonMistake": "To nie zawsze karanie milczeniem. Świadome ignorowanie i przeciążenie wyglądają z zewnątrz tak samo, ale wymagają przeciwnych reakcji.",
       "figures": [],
-      "evidenceNote": "Jeden z czterech wzorców Gottmana, z opisaną podstawą fizjologiczną.",
+      "evidenceNote": "Wycofanie się w odpowiedzi na nacisk partnera jest dobrze zbadane i wiąże się z gorszymi relacjami. Dane o przeciążeniu fizjologicznym jako jego przyczynie są niejednoznaczne.",
       "related": ["four", "avoidant"],
       "sources": [
         {
@@ -968,6 +968,18 @@
         {
           "title": "Eldridge & Christensen (2002). Demand-withdraw communication",
           "url": "https://doi.org/10.1017/CBO9780511500077.016"
+        },
+        {
+          "title": "Schrodt, Witt & Shimkowski (2014). The demand/withdraw pattern of interaction (meta-analysis)",
+          "url": "https://doi.org/10.1080/03637751.2013.813632"
+        },
+        {
+          "title": "Baucom et al. (2011). The language of demand/withdraw",
+          "url": "https://doi.org/10.1037/a0024064"
+        },
+        {
+          "title": "Morgan & Woodin (2026). Attachment insecurity, emotional flooding, and conflict behaviors",
+          "url": "https://doi.org/10.1111/jmft.70142"
         }
       ]
     },
@@ -1765,7 +1777,7 @@
       "paragraphs": [
         "<b>Pauza</b> jest ogłoszona: „potrzebuję dwudziestu minut, potem wrócimy”.",
         "<b>Stonewalling</b> to wyjście bez słowa i bez powrotu, po którym temat po prostu znika.",
-        "Fizjologicznie mogą wyglądać tak samo — człowieka przeciążyło. Różnica polega na tym, czy jest umowa o powrocie."
+        "Fizjologicznie mogą wyglądać tak samo — człowiek może być przeciążony. Różnica polega na tym, czy jest umowa o powrocie."
       ],
       "concepts": ["stonewall", "avoidant"]
     },
