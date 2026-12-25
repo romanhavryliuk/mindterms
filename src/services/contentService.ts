@@ -15,7 +15,7 @@ import type {
   ContentMeta,
   HelpCard,
 } from '@/types';
-import { getFirstLetter, truncate } from '@/utils/formatters';
+import { getFirstLetter, toSearchText, truncate } from '@/utils/formatters';
 
 /**
  * Читання і валідація content.json кожної мови. Виклик відбувається під час
@@ -146,15 +146,15 @@ export function getSearchIndex(locale: Locale): SearchEntry[] {
     categoryId: concept.category,
     categoryName: categoryById.get(concept.category)?.name ?? '',
     categoryColor: categoryById.get(concept.category)?.color ?? '',
-    haystack: [
-      concept.definition,
-      ...concept.manifestations,
-      concept.example,
-      concept.commonMistake,
-      concept.evidenceNote,
-    ]
-      .join(' ')
-      .toLocaleLowerCase(locale),
+    haystack: toSearchText(
+      [
+        concept.definition,
+        ...concept.manifestations,
+        concept.example,
+        concept.commonMistake,
+        concept.evidenceNote,
+      ].join(' ')
+    ),
   }));
 }
 

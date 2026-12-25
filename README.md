@@ -20,7 +20,7 @@ an evidence rating from 1 to 3, and the article says out loud where the data is 
 | Topics                        | 12                         |
 | Collections by life situation | 6                          |
 | Commonly confused pairs       | 9                          |
-| Primary sources linked        | 96                         |
+| Primary sources linked        | 97                         |
 | Languages                     | Ukrainian, English, Polish |
 
 Evidence ratings across the 48 concepts: **33** on solid ground, **13** partly

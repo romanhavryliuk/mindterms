@@ -1,4 +1,5 @@
 import type { EvidenceLevel } from '@/types';
+import { toSearchText } from '@/utils/formatters';
 
 /**
  * Пошук по індексу понять. Індекс збирається на сервері під час збірки
@@ -15,7 +16,7 @@ export type SearchEntry = {
   categoryName: string;
   /** Ключ кольору теми для маркера; відповідає змінній --c-{color} */
   categoryColor: string;
-  /** Склеєний текст статті у нижньому регістрі — для пошуку по тілу */
+  /** Склеєний текст статті після toSearchText — для пошуку по тілу */
   haystack: string;
 };
 
@@ -27,7 +28,7 @@ export type SearchResult = SearchEntry & {
 export const MIN_QUERY_LENGTH = 2;
 
 function normalize(value: string): string {
-  return value.trim().toLocaleLowerCase('uk');
+  return toSearchText(value.trim());
 }
 
 /** Ранжування як у прототипі: назва важливіша за визначення, воно — за текст */

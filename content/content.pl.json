@@ -98,15 +98,15 @@
       "title": "Ekstrawersja i introwersja",
       "original": "Extraversion / Introversion",
       "evidence": 3,
-      "definition": "Nie o nieśmiałości, lecz o tym, skąd bierze się energia i jak silnej stymulacji zewnętrznej potrzebuje układ nerwowy.",
+      "definition": "Nie o nieśmiałości, lecz o tym, jak bardzo człowieka ciągnie do towarzystwa, aktywności i wyrazistych wrażeń.",
       "manifestations": [
-        "Ekstrawertyk regeneruje się w kontakcie z ludźmi, introwertyk — w samotności",
+        "Ekstrawertyk częściej szuka towarzystwa i nowych wrażeń, introwertykowi wystarcza mniejsze grono",
         "Introwertyk może być świetnym mówcą: to umiejętność, a nie temperament",
         "Nieśmiałość to osobna sprawa: to strach przed oceną i zdarza się u obu",
         "Większość ludzi jest w środku skali, czystych biegunów jest niewiele"
       ],
-      "example": "Po dniu spotkań ekstrawertyk idzie z kolegami do baru i wraca rześki. Introwertyk idzie do domu i milczy przez godzinę — nie dlatego, że się obraził, tylko dlatego, że tak się ładuje.",
-      "commonMistake": "„Introwertyk to ktoś, kto nie lubi ludzi”. W rzeczywistości introwertycy często mają głębokie relacje, tyle że mniej liczne i bardziej wybrane. Mylenie tego z fobią społeczną to najczęstszy błąd przy tym pojęciu.",
+      "example": "Po dniu spotkań ekstrawertyk zaprasza kolegów do baru, bo wieczór w towarzystwie go pociąga. Introwertyk też miał dobry dzień, ale idzie do domu — nie dlatego, że się obraził, tylko dlatego, że woli spokojny wieczór. Zmęczeni mogą być przy tym obaj.",
+      "commonMistake": "„Introwertyk to ktoś, kto nie lubi ludzi”. W rzeczywistości introwertycy często mają głębokie relacje, tyle że mniej liczne i bardziej wybrane. Inna popularna teza — „introwertyk ładuje się w samotności, a ekstrawertyk wśród ludzi” — ma niewiele dowodów: w niewielkim badaniu z 2020 roku kilka godzin po kontaktach z ludźmi narastało zmęczenie, a różnicy między ekstrawertykami i introwertykami nie znaleziono.",
       "figures": [
         {
           "value": "r≈0,70",
@@ -117,12 +117,16 @@
       "related": ["bigfive", "hsp"],
       "sources": [
         {
-          "title": "Costa & McCrae (1992). Revised NEO Personality Inventory manual",
-          "url": "https://scholar.google.com/scholar?q=Costa+McCrae+1992+NEO+PI-R+professional+manual"
+          "title": "Costa & McCrae (2008). The Revised NEO Personality Inventory (NEO-PI-R)",
+          "url": "https://doi.org/10.4135/9781849200479.n9"
         },
         {
           "title": "APA Dictionary: extraversion",
           "url": "https://dictionary.apa.org/extraversion"
+        },
+        {
+          "title": "Leikas (2020). Sociable behavior is related to later fatigue",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260435/"
         }
       ]
     },
@@ -157,11 +161,11 @@
       "sources": [
         {
           "title": "Goldberg (1990). An alternative description of personality",
-          "url": "https://scholar.google.com/scholar?q=Goldberg+1990+alternative+description+of+personality+Big-Five+factor+structure"
+          "url": "https://doi.org/10.1037/0022-3514.59.6.1216"
         },
         {
           "title": "Barrick & Mount (1991). The Big Five and job performance",
-          "url": "https://scholar.google.com/scholar?q=Barrick+Mount+1991+Big+Five+personality+dimensions+job+performance+meta-analysis"
+          "url": "https://doi.org/10.1111/j.1744-6570.1991.tb00688.x"
         }
       ]
     },
@@ -195,11 +199,11 @@
       "sources": [
         {
           "title": "Pittenger (2005). Cautionary comments regarding the MBTI",
-          "url": "https://scholar.google.com/scholar?q=Pittenger+2005+cautionary+comments+regarding+the+Myers-Briggs+Type+Indicator"
+          "url": "https://doi.org/10.1037/1065-9293.57.3.210"
         },
         {
           "title": "Druckman & Bjork (1991). In the Mind’s Eye. National Academy of Sciences",
-          "url": "https://scholar.google.com/scholar?q=Druckman+Bjork+1991+In+the+Mind+Eye+enhancing+human+performance"
+          "url": "https://doi.org/10.17226/1580"
         }
       ]
     },
@@ -229,11 +233,11 @@
       "sources": [
         {
           "title": "Aron & Aron (1997). Sensory-processing sensitivity",
-          "url": "https://scholar.google.com/scholar?q=Aron+Aron+1997+sensory-processing+sensitivity+and+its+relation+to+introversion+emotionality"
+          "url": "https://doi.org/10.1037/0022-3514.73.2.345"
         },
         {
           "title": "Greven et al. (2019). Sensory processing sensitivity: review",
-          "url": "https://scholar.google.com/scholar?q=Greven+2019+sensory+processing+sensitivity+review+of+research+and+agenda"
+          "url": "https://doi.org/10.1016/j.neubiorev.2019.01.009"
         }
       ]
     },
@@ -267,11 +271,11 @@
       "sources": [
         {
           "title": "Hazan & Shaver (1987). Romantic love as an attachment process",
-          "url": "https://scholar.google.com/scholar?q=Hazan+Shaver+1987+romantic+love+conceptualized+as+an+attachment+process"
+          "url": "https://doi.org/10.1037/0022-3514.52.3.511"
         },
         {
           "title": "Mickelson, Kessler & Shaver (1997). Attachment in a national sample",
-          "url": "https://scholar.google.com/scholar?q=Mickelson+Kessler+Shaver+1997+adult+attachment+in+a+nationally+representative+sample"
+          "url": "https://doi.org/10.1037/0022-3514.73.5.1092"
         }
       ]
     },
@@ -305,7 +309,7 @@
       "sources": [
         {
           "title": "Mikulincer & Shaver (2007). Attachment in Adulthood",
-          "url": "https://scholar.google.com/scholar?q=Mikulincer+Shaver+attachment+in+adulthood+structure+dynamics+and+change"
+          "url": "https://openlibrary.org/works/OL18346465W"
         },
         {
           "title": "APA Dictionary: attachment style",
@@ -339,11 +343,11 @@
       "sources": [
         {
           "title": "Diamond, Hicks & Otter-Henderson (2006). Physiological evidence",
-          "url": "https://scholar.google.com/scholar?q=Diamond+Hicks+Otter-Henderson+2006+physiological+evidence+avoidant+attachment"
+          "url": "https://doi.org/10.1177/0265407506062470"
         },
         {
           "title": "Bakermans-Kranenburg & van IJzendoorn (2009). AAI meta-analysis",
-          "url": "https://scholar.google.com/scholar?q=Bakermans-Kranenburg+van+IJzendoorn+2009+first+10000+Adult+Attachment+Interviews"
+          "url": "https://doi.org/10.1080/14616730902814762"
         }
       ]
     },
@@ -376,12 +380,12 @@
       "related": ["anxious", "avoidant"],
       "sources": [
         {
-          "title": "Main & Solomon (1990). Disorganized/disoriented attachment",
-          "url": "https://scholar.google.com/scholar?q=Main+Solomon+1990+procedures+for+identifying+infants+as+disorganized+disoriented"
+          "title": "Main & Solomon (1990). Disorganized/disoriented attachment. In: Attachment in the Preschool Years",
+          "url": "https://openlibrary.org/works/OL16286612W"
         },
         {
-          "title": "Woodhouse et al. Attachment and PTSD meta-analysis",
-          "url": "https://scholar.google.com/scholar?q=attachment+style+PTSD+meta-analysis+disorganized+fearful+avoidant"
+          "title": "Woodhouse, Ayers & Field (2015). Attachment and PTSD meta-analysis",
+          "url": "https://doi.org/10.1016/j.janxdis.2015.07.002"
         }
       ]
     },
@@ -415,11 +419,11 @@
       "sources": [
         {
           "title": "Paulhus & Williams (2002). The Dark Triad of personality",
-          "url": "https://scholar.google.com/scholar?q=Paulhus+Williams+2002+dark+triad+of+personality+narcissism+Machiavellianism+psychopathy"
+          "url": "https://doi.org/10.1016/S0092-6566(02)00505-6"
         },
         {
-          "title": "Miller et al. Grandiose and vulnerable narcissism",
-          "url": "https://scholar.google.com/scholar?q=Miller+grandiose+vulnerable+narcissism+nomological+network+comparison"
+          "title": "Miller et al. (2011). Grandiose and vulnerable narcissism",
+          "url": "https://doi.org/10.1111/j.1467-6494.2010.00711.x"
         }
       ]
     },
@@ -444,7 +448,7 @@
       "sources": [
         {
           "title": "Christie & Geis (1970). Studies in Machiavellianism",
-          "url": "https://scholar.google.com/scholar?q=Christie+Geis+1970+studies+in+Machiavellianism"
+          "url": "https://doi.org/10.1016/C2013-0-10497-7"
         },
         {
           "title": "APA Dictionary: Machiavellianism",
@@ -472,12 +476,12 @@
       "related": ["narc", "mach"],
       "sources": [
         {
-          "title": "Hare (1991/2003). Psychopathy Checklist–Revised",
-          "url": "https://scholar.google.com/scholar?q=Hare+psychopathy+checklist+revised+PCL-R+manual"
+          "title": "Hare (1991). Psychopathy Checklist–Revised",
+          "url": "https://doi.org/10.1037/t01167-000"
         },
         {
           "title": "Paulhus & Williams (2002). The Dark Triad of personality",
-          "url": "https://scholar.google.com/scholar?q=Paulhus+Williams+2002+dark+triad+of+personality"
+          "url": "https://doi.org/10.1016/S0092-6566(02)00505-6"
         }
       ]
     },
@@ -502,11 +506,11 @@
       "sources": [
         {
           "title": "Ross (1977). The intuitive psychologist and his shortcomings",
-          "url": "https://scholar.google.com/scholar?q=Ross+1977+intuitive+psychologist+and+his+shortcomings+distortions+attribution"
+          "url": "https://doi.org/10.1016/S0065-2601(08)60357-3"
         },
         {
           "title": "Choi, Nisbett & Norenzayan (1999). Causal attribution across cultures",
-          "url": "https://scholar.google.com/scholar?q=Choi+Nisbett+Norenzayan+1999+causal+attribution+across+cultures+variation+universality"
+          "url": "https://doi.org/10.1037/0033-2909.125.1.47"
         }
       ]
     },
@@ -531,7 +535,7 @@
       "sources": [
         {
           "title": "Nickerson (1998). Confirmation bias: a ubiquitous phenomenon",
-          "url": "https://scholar.google.com/scholar?q=Nickerson+1998+confirmation+bias+ubiquitous+phenomenon+in+many+guises"
+          "url": "https://doi.org/10.1037/1089-2680.2.2.175"
         },
         {
           "title": "APA Dictionary: confirmation bias",
@@ -559,11 +563,11 @@
       "sources": [
         {
           "title": "Kruger & Dunning (1999). Unskilled and unaware of it",
-          "url": "https://scholar.google.com/scholar?q=Kruger+Dunning+1999+unskilled+and+unaware+of+it+difficulties+recognizing+incompetence"
+          "url": "https://doi.org/10.1037/0022-3514.77.6.1121"
         },
         {
           "title": "Nuhfer et al. (2017). Critique of the Dunning-Kruger effect",
-          "url": "https://scholar.google.com/scholar?q=Nuhfer+2017+random+number+simulations+reveal+Dunning-Kruger+effect+critique"
+          "url": "https://doi.org/10.5038/1936-4660.10.1.4"
         }
       ]
     },
@@ -588,7 +592,7 @@
       "sources": [
         {
           "title": "Arkes & Blumer (1985). The psychology of sunk cost",
-          "url": "https://scholar.google.com/scholar?q=Arkes+Blumer+1985+the+psychology+of+sunk+cost"
+          "url": "https://doi.org/10.1016/0749-5978(85)90049-4"
         },
         {
           "title": "APA Dictionary: sunk cost fallacy",
@@ -617,7 +621,7 @@
       "sources": [
         {
           "title": "Vaillant (1992). Ego Mechanisms of Defense",
-          "url": "https://scholar.google.com/scholar?q=Vaillant+1992+ego+mechanisms+of+defense+a+guide+for+clinicians+and+researchers"
+          "url": "https://doi.org/10.1176/appi.books.9798894550190"
         },
         {
           "title": "APA Dictionary: denial",
@@ -645,11 +649,11 @@
       "sources": [
         {
           "title": "Baumeister, Dale & Sommer (1998). Freudian defense mechanisms",
-          "url": "https://scholar.google.com/scholar?q=Baumeister+Dale+Sommer+1998+freudian+defense+mechanisms+empirical+findings+social+psychology"
+          "url": "https://doi.org/10.1111/1467-6494.00043"
         },
         {
           "title": "Newman, Duff & Baumeister (1997). Projection and suppression",
-          "url": "https://scholar.google.com/scholar?q=Newman+Duff+Baumeister+1997+new+look+at+defensive+projection"
+          "url": "https://doi.org/10.1037/0022-3514.72.5.980"
         }
       ]
     },
@@ -673,7 +677,7 @@
       "sources": [
         {
           "title": "Nisbett & Wilson (1977). Telling more than we can know",
-          "url": "https://scholar.google.com/scholar?q=Nisbett+Wilson+1977+telling+more+than+we+can+know+verbal+reports+on+mental+processes"
+          "url": "https://doi.org/10.1037/0033-295X.84.3.231"
         },
         {
           "title": "APA Dictionary: rationalization",
@@ -702,7 +706,7 @@
       "sources": [
         {
           "title": "Vaillant (1992). Ego Mechanisms of Defense",
-          "url": "https://scholar.google.com/scholar?q=Vaillant+ego+mechanisms+of+defense+mature+defenses+sublimation"
+          "url": "https://doi.org/10.1176/appi.books.9798894550190"
         },
         {
           "title": "APA Dictionary: sublimation",
@@ -731,11 +735,11 @@
       "sources": [
         {
           "title": "Alberti & Emmons. Your Perfect Right (assertiveness training)",
-          "url": "https://scholar.google.com/scholar?q=Alberti+Emmons+your+perfect+right+assertiveness+training+effectiveness"
+          "url": "https://openlibrary.org/works/OL2922059W"
         },
         {
           "title": "Speed, Goldstein & Goldfried (2018). Assertiveness training review",
-          "url": "https://scholar.google.com/scholar?q=Speed+Goldstein+Goldfried+2018+assertiveness+training+forgotten+evidence-based+treatment"
+          "url": "https://doi.org/10.1111/cpsp.12216"
         }
       ]
     },
@@ -760,7 +764,7 @@
       "sources": [
         {
           "title": "Speed, Goldstein & Goldfried (2018). Assertiveness training",
-          "url": "https://scholar.google.com/scholar?q=assertiveness+training+forgotten+evidence+based+treatment+passive+communication"
+          "url": "https://doi.org/10.1111/cpsp.12216"
         },
         {
           "title": "APA Dictionary: assertiveness training",
@@ -789,7 +793,7 @@
       "sources": [
         {
           "title": "Gottman & Levenson (1992). Marital processes predictive of dissolution",
-          "url": "https://scholar.google.com/scholar?q=Gottman+Levenson+1992+marital+processes+predictive+of+later+dissolution"
+          "url": "https://doi.org/10.1037/0022-3514.63.2.221"
         },
         {
           "title": "APA Dictionary: verbal aggression",
@@ -817,8 +821,8 @@
       "related": ["passive", "aggr"],
       "sources": [
         {
-          "title": "Wetzler & Jose. Passive-aggressive personality: history and status",
-          "url": "https://scholar.google.com/scholar?q=Wetzler+passive+aggressive+personality+disorder+history+controversy"
+          "title": "Wetzler & Jose (2012). Passive-aggressive personality disorder: the demise of a syndrome",
+          "url": "https://doi.org/10.1093/oxfordhb/9780199735013.013.0031"
         },
         {
           "title": "APA Dictionary: passive-aggressive",
@@ -847,11 +851,11 @@
       "sources": [
         {
           "title": "Sweet (2019). The sociology of gaslighting",
-          "url": "https://scholar.google.com/scholar?q=Sweet+2019+the+sociology+of+gaslighting+American+Sociological+Review"
+          "url": "https://doi.org/10.1177/0003122419874843"
         },
         {
           "title": "Stern (2007). The Gaslight Effect",
-          "url": "https://scholar.google.com/scholar?q=Stern+2007+the+gaslight+effect+how+to+spot+and+survive+manipulation"
+          "url": "https://openlibrary.org/works/OL8526688W"
         }
       ]
     },
@@ -876,11 +880,11 @@
       "sources": [
         {
           "title": "Strutzenberg et al. (2017). Love-bombing: a narcissistic approach",
-          "url": "https://scholar.google.com/scholar?q=Strutzenberg+2017+love+bombing+narcissistic+approach+to+relationship+formation"
+          "url": "https://doi.org/10.54119/discovery.zxgc9960"
         },
         {
-          "title": "Archer-Kuhn & de Villiers. Love bombing in coercive control",
-          "url": "https://scholar.google.com/scholar?q=love+bombing+coercive+control+intimate+partner+research"
+          "title": "Klein, Li & Wood (2023). A qualitative analysis of gaslighting in romantic relationships",
+          "url": "https://doi.org/10.1111/pere.12510"
         }
       ]
     },
@@ -914,11 +918,11 @@
       "sources": [
         {
           "title": "Gottman & Levenson (1992). Marital processes predictive of dissolution",
-          "url": "https://scholar.google.com/scholar?q=Gottman+Levenson+1992+marital+processes+predictive+of+later+dissolution+behavior"
+          "url": "https://doi.org/10.1037/0022-3514.63.2.221"
         },
         {
           "title": "Gottman & Silver. The Seven Principles for Making Marriage Work",
-          "url": "https://scholar.google.com/scholar?q=Gottman+seven+principles+for+making+marriage+work+four+horsemen"
+          "url": "https://openlibrary.org/works/OL1982054W"
         }
       ]
     },
@@ -942,12 +946,12 @@
       "related": ["four", "avoidant"],
       "sources": [
         {
-          "title": "Gottman & Levenson (1992). Physiological arousal and withdrawal",
-          "url": "https://scholar.google.com/scholar?q=Gottman+Levenson+physiological+arousal+stonewalling+marital+conflict+flooding"
+          "title": "Gottman & Levenson (1992). Marital processes predictive of dissolution",
+          "url": "https://doi.org/10.1037/0022-3514.63.2.221"
         },
         {
-          "title": "Eldridge & Christensen. Demand-withdraw communication",
-          "url": "https://scholar.google.com/scholar?q=Eldridge+Christensen+demand+withdraw+communication+during+couple+conflict+review"
+          "title": "Eldridge & Christensen (2002). Demand-withdraw communication",
+          "url": "https://doi.org/10.1017/CBO9780511500077.016"
         }
       ]
     },
@@ -971,12 +975,12 @@
       "related": ["alexi", "burnout", "avoidance"],
       "sources": [
         {
-          "title": "Gross (1998, 2015). Emotion regulation: process model",
-          "url": "https://scholar.google.com/scholar?q=Gross+2015+emotion+regulation+current+status+and+future+prospects+process+model"
+          "title": "Gross (2015). Emotion regulation: current status and future prospects",
+          "url": "https://doi.org/10.1080/1047840X.2014.940781"
         },
         {
           "title": "Gross & John (2003). Individual differences in emotion regulation",
-          "url": "https://scholar.google.com/scholar?q=Gross+John+2003+individual+differences+in+two+emotion+regulation+processes"
+          "url": "https://doi.org/10.1037/0022-3514.85.2.348"
         }
       ]
     },
@@ -1001,11 +1005,11 @@
       "sources": [
         {
           "title": "Tangney & Dearing (2002). Shame and Guilt",
-          "url": "https://scholar.google.com/scholar?q=Tangney+Dearing+2002+shame+and+guilt+emotions+and+social+behavior"
+          "url": "https://openlibrary.org/works/OL20996022W"
         },
         {
           "title": "Tangney, Stuewig & Mashek (2007). Moral emotions and behavior",
-          "url": "https://scholar.google.com/scholar?q=Tangney+Stuewig+Mashek+2007+moral+emotions+and+moral+behavior+annual+review"
+          "url": "https://doi.org/10.1146/annurev.psych.56.091103.070145"
         }
       ]
     },
@@ -1034,8 +1038,8 @@
       "related": ["regul", "shame"],
       "sources": [
         {
-          "title": "Taylor, Bagby & Parker. Toronto Alexithymia Scale",
-          "url": "https://scholar.google.com/scholar?q=Taylor+Bagby+Parker+twenty-item+Toronto+Alexithymia+Scale+validity"
+          "title": "Bagby, Taylor & Parker (1994). The twenty-item Toronto Alexithymia Scale: validity",
+          "url": "https://doi.org/10.1016/0022-3999(94)90006-X"
         },
         {
           "title": "APA Dictionary: alexithymia",
@@ -1069,11 +1073,11 @@
       "sources": [
         {
           "title": "Ekman (1992). An argument for basic emotions",
-          "url": "https://scholar.google.com/scholar?q=Ekman+1992+an+argument+for+basic+emotions"
+          "url": "https://doi.org/10.1080/02699939208411068"
         },
         {
           "title": "Barrett et al. (2019). Emotional expressions reconsidered",
-          "url": "https://scholar.google.com/scholar?q=Barrett+2019+emotional+expressions+reconsidered+challenges+to+inferring+emotion+from+human+facial+movements"
+          "url": "https://doi.org/10.1177/1529100619832930"
         }
       ]
     },
@@ -1097,12 +1101,12 @@
       "related": ["anxiety_fear", "stonewall", "ptsd"],
       "sources": [
         {
-          "title": "Cannon (1929). Bodily Changes in Pain, Hunger, Fear and Rage",
-          "url": "https://scholar.google.com/scholar?q=Cannon+1929+bodily+changes+in+pain+hunger+fear+and+rage"
+          "title": "Cannon (1915). Bodily Changes in Pain, Hunger, Fear and Rage",
+          "url": "https://doi.org/10.1037/10013-000"
         },
         {
           "title": "Schauer & Elbert (2010). Dissociation following traumatic stress",
-          "url": "https://scholar.google.com/scholar?q=Schauer+Elbert+2010+dissociation+following+traumatic+stress+defense+cascade"
+          "url": "https://doi.org/10.1027/0044-3409/a000018"
         }
       ]
     },
@@ -1127,7 +1131,7 @@
       "sources": [
         {
           "title": "Barlow (2002). Anxiety and Its Disorders",
-          "url": "https://scholar.google.com/scholar?q=Barlow+2002+anxiety+and+its+disorders+nature+and+treatment+of+anxiety+and+panic"
+          "url": "https://openlibrary.org/works/OL1885791W"
         },
         {
           "title": "APA Dictionary: anxiety",
@@ -1155,12 +1159,12 @@
       "related": ["anxiety_fear", "sunk", "passive"],
       "sources": [
         {
-          "title": "Mowrer (1960). Two-factor theory of avoidance learning",
-          "url": "https://scholar.google.com/scholar?q=Mowrer+two+factor+theory+avoidance+learning+negative+reinforcement+anxiety"
+          "title": "Mowrer (1960). Two-factor learning theory",
+          "url": "https://doi.org/10.1037/10802-003"
         },
         {
           "title": "Craske et al. (2014). Maximizing exposure therapy",
-          "url": "https://scholar.google.com/scholar?q=Craske+2014+maximizing+exposure+therapy+an+inhibitory+learning+approach"
+          "url": "https://doi.org/10.1016/j.brat.2014.04.006"
         }
       ]
     },
@@ -1190,7 +1194,7 @@
       "sources": [
         {
           "title": "Maslach & Leiter (2016). Understanding the burnout experience",
-          "url": "https://scholar.google.com/scholar?q=Maslach+Leiter+2016+understanding+the+burnout+experience+recent+research+implications+for+psychiatry"
+          "url": "https://doi.org/10.1002/wps.20311"
         },
         {
           "title": "WHO: wypalenie zawodowe w ICD-11",
@@ -1219,11 +1223,11 @@
       "sources": [
         {
           "title": "Bonanno (2004). Loss, trauma, and human resilience",
-          "url": "https://scholar.google.com/scholar?q=Bonanno+2004+loss+trauma+and+human+resilience+underestimated+capacity+to+thrive"
+          "url": "https://doi.org/10.1037/0003-066X.59.1.20"
         },
         {
           "title": "Frazier et al. (2009). Does self-reported posttraumatic growth reflect real change?",
-          "url": "https://scholar.google.com/scholar?q=Frazier+2009+does+self-reported+posttraumatic+growth+reflect+genuine+positive+change"
+          "url": "https://doi.org/10.1111/j.1467-9280.2009.02381.x"
         }
       ]
     },
@@ -1248,11 +1252,11 @@
       "sources": [
         {
           "title": "Bartlett (1932). Remembering: A Study in Experimental Psychology",
-          "url": "https://scholar.google.com/scholar?q=Bartlett+1932+remembering+a+study+in+experimental+and+social+psychology"
+          "url": "https://doi.org/10.1017/CBO9780511759185"
         },
         {
           "title": "Loftus & Palmer (1974). Reconstruction of automobile destruction",
-          "url": "https://scholar.google.com/scholar?q=Loftus+Palmer+1974+reconstruction+of+automobile+destruction+eyewitness"
+          "url": "https://doi.org/10.1016/S0022-5371(74)80011-3"
         }
       ]
     },
@@ -1277,11 +1281,11 @@
       "sources": [
         {
           "title": "Loftus (1997). Creating false memories",
-          "url": "https://scholar.google.com/scholar?q=Loftus+1997+creating+false+memories+scientific+american"
+          "url": "https://doi.org/10.1038/scientificamerican0997-70"
         },
         {
           "title": "Loftus & Pickrell (1995). The formation of false memories",
-          "url": "https://scholar.google.com/scholar?q=Loftus+Pickrell+1995+the+formation+of+false+memories+lost+in+the+mall"
+          "url": "https://doi.org/10.3928/0048-5713-19951201-07"
         }
       ]
     },
@@ -1311,11 +1315,11 @@
       "sources": [
         {
           "title": "Cowan (2001). The magical number four in short-term memory",
-          "url": "https://scholar.google.com/scholar?q=Cowan+2001+the+magical+number+4+in+short-term+memory+reconsideration+mental+storage+capacity"
+          "url": "https://doi.org/10.1017/S0140525X01003922"
         },
         {
           "title": "Melby-Lervåg & Hulme (2013). Working memory training meta-analysis",
-          "url": "https://scholar.google.com/scholar?q=Melby-Lervag+Hulme+2013+is+working+memory+training+effective+meta-analytic+review"
+          "url": "https://doi.org/10.1037/a0028228"
         }
       ]
     },
@@ -1340,11 +1344,11 @@
       "sources": [
         {
           "title": "Rubinstein, Meyer & Evans (2001). Executive control of task switching",
-          "url": "https://scholar.google.com/scholar?q=Rubinstein+Meyer+Evans+2001+executive+control+of+cognitive+processes+in+task+switching"
+          "url": "https://doi.org/10.1037/0096-1523.27.4.763"
         },
         {
           "title": "Ophir, Nass & Wagner (2009). Cognitive control in media multitaskers",
-          "url": "https://scholar.google.com/scholar?q=Ophir+Nass+Wagner+2009+cognitive+control+in+media+multitaskers"
+          "url": "https://doi.org/10.1073/pnas.0903620106"
         }
       ]
     },
@@ -1374,11 +1378,11 @@
       "sources": [
         {
           "title": "Deci & Ryan (2000). Self-determination theory",
-          "url": "https://scholar.google.com/scholar?q=Deci+Ryan+2000+the+what+and+why+of+goal+pursuits+human+needs+self-determination"
+          "url": "https://doi.org/10.1207/S15327965PLI1104_01"
         },
         {
           "title": "Deci, Koestner & Ryan (1999). Undermining effect meta-analysis",
-          "url": "https://scholar.google.com/scholar?q=Deci+Koestner+Ryan+1999+meta-analytic+review+of+experiments+examining+effects+of+extrinsic+rewards"
+          "url": "https://doi.org/10.1037/0033-2909.125.6.627"
         }
       ]
     },
@@ -1403,7 +1407,7 @@
       "sources": [
         {
           "title": "Maier & Seligman (2016). Learned helplessness at fifty",
-          "url": "https://scholar.google.com/scholar?q=Maier+Seligman+2016+learned+helplessness+at+fifty+insights+from+neuroscience"
+          "url": "https://doi.org/10.1037/rev0000033"
         },
         {
           "title": "APA Dictionary: learned helplessness",
@@ -1432,11 +1436,11 @@
       "sources": [
         {
           "title": "Sirois & Pychyl (2013). Procrastination and mood repair",
-          "url": "https://scholar.google.com/scholar?q=Sirois+Pychyl+2013+procrastination+and+the+priority+of+short-term+mood+regulation"
+          "url": "https://doi.org/10.1111/spc3.12011"
         },
         {
           "title": "Steel (2007). The nature of procrastination",
-          "url": "https://scholar.google.com/scholar?q=Steel+2007+the+nature+of+procrastination+meta-analytic+and+theoretical+review"
+          "url": "https://doi.org/10.1037/0033-2909.133.1.65"
         }
       ]
     },
@@ -1470,11 +1474,11 @@
       "sources": [
         {
           "title": "Sisk et al. (2018). Growth mind-sets: two meta-analyses",
-          "url": "https://scholar.google.com/scholar?q=Sisk+2018+to+what+extent+and+under+which+circumstances+are+growth+mindsets+important+to+academic+achievement"
+          "url": "https://doi.org/10.1177/0956797617739704"
         },
         {
           "title": "Macnamara & Burgoyne (2023). Growth mindset interventions meta-analysis",
-          "url": "https://scholar.google.com/scholar?q=Macnamara+Burgoyne+do+growth+mindset+interventions+impact+students+academic+achievement+systematic+review"
+          "url": "https://doi.org/10.1037/bul0000352"
         }
       ]
     },
@@ -1508,11 +1512,11 @@
       "sources": [
         {
           "title": "Asch (1955). Opinions and social pressure",
-          "url": "https://scholar.google.com/scholar?q=Asch+1955+opinions+and+social+pressure+scientific+american"
+          "url": "https://doi.org/10.1038/scientificamerican1155-31"
         },
         {
           "title": "Bond & Smith (1996). Culture and conformity meta-analysis",
-          "url": "https://scholar.google.com/scholar?q=Bond+Smith+1996+culture+and+conformity+meta-analysis+of+studies+using+Asch+line+judgment+task"
+          "url": "https://doi.org/10.1037/0033-2909.119.1.111"
         }
       ]
     },
@@ -1550,11 +1554,11 @@
       "sources": [
         {
           "title": "Milgram (1963). Behavioral study of obedience",
-          "url": "https://scholar.google.com/scholar?q=Milgram+1963+behavioral+study+of+obedience+journal+abnormal+social+psychology"
+          "url": "https://doi.org/10.1037/h0040525"
         },
         {
           "title": "Perry (2013). Behind the Shock Machine",
-          "url": "https://scholar.google.com/scholar?q=Perry+2013+behind+the+shock+machine+untold+story+of+notorious+Milgram+psychology+experiments"
+          "url": "https://openlibrary.org/works/OL17582341W"
         }
       ]
     },
@@ -1571,7 +1575,7 @@
         "Najskuteczniej działa zwrócenie się do jednej konkretnej osoby, a nie do wszystkich",
         "W realnych konfliktach ulicznych ktoś interweniuje znacznie częściej niż w laboratorium"
       ],
-      "example": "Sam na sam o napaści zawiadomiło 85% uczestników. Ci sami ludzie, przekonani, że słyszy to jeszcze czworo — tylko 31%.",
+      "example": "W eksperymencie uczestnicy słyszeli, jak rozmówca dostaje napadu drgawek. Wśród osób przekonanych, że są jedynym świadkiem, pomoc wezwało 85%. W innej grupie, gdzie każdy sądził, że słyszą to jeszcze cztery osoby, zrobiło to tylko 31%.",
       "commonMistake": "Historia o 38 świadkach zabójstwa Kitty Genovese, od której zaczął się cały ten nurt, okazała się mocno wyolbrzymiona przez gazetę. Eksperymenty na niej zbudowane okazały się jednak solidne.",
       "figures": [
         {
@@ -1592,11 +1596,11 @@
       "sources": [
         {
           "title": "Darley & Latané (1968). Bystander intervention in emergencies",
-          "url": "https://scholar.google.com/scholar?q=Darley+Latane+1968+bystander+intervention+in+emergencies+diffusion+of+responsibility"
+          "url": "https://doi.org/10.1037/h0025589"
         },
         {
           "title": "Philpot et al. (2020). CCTV evidence of bystander intervention",
-          "url": "https://scholar.google.com/scholar?q=Philpot+2020+would+I+be+helped+cross-national+CCTV+footage+shows+bystander+intervention"
+          "url": "https://doi.org/10.1037/amp0000469"
         }
       ]
     },
@@ -1621,11 +1625,11 @@
       "sources": [
         {
           "title": "Janis (1972). Victims of Groupthink",
-          "url": "https://scholar.google.com/scholar?q=Janis+1972+victims+of+groupthink+psychological+study+of+foreign+policy+decisions"
+          "url": "https://openlibrary.org/works/OL1282016W"
         },
         {
           "title": "Esser (1998). Alive and well after 25 years: review of groupthink research",
-          "url": "https://scholar.google.com/scholar?q=Esser+1998+alive+and+well+after+25+years+review+of+groupthink+research"
+          "url": "https://doi.org/10.1006/obhd.1998.2758"
         }
       ]
     }
@@ -1693,9 +1697,9 @@
       "a": "Introwersja",
       "b": "Fobia społeczna",
       "paragraphs": [
-        "<b>Introwersja</b> dotyczy zasobów: kontakt z ludźmi zużywa energię, samotność ją zwraca.",
+        "<b>Introwersja</b> dotyczy upodobań: wystarcza mniejsze grono i spokojniejsze wrażenia, i nie ma w tym lęku.",
         "<b>Lęk społeczny</b> dotyczy strachu przed oceną: człowiek może bardzo chcieć kontaktu i jednocześnie bać się, że się ośmieszy.",
-        "Introwertyk wychodzi z imprezy zadowolony i zmęczony. Osoba z lękiem społecznym po imprezie odtwarza w głowie wszystko, co powiedziała nie tak."
+        "Introwertyk wychodzi z imprezy wcześniej, bo ma już dość, i spokojnie idzie spać. Osoba z lękiem społecznym po imprezie odtwarza w głowie wszystko, co powiedziała nie tak."
       ],
       "concepts": ["introext", "anxiety_fear"]
     },

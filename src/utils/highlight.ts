@@ -1,3 +1,5 @@
+import { toSearchText } from '@/utils/formatters';
+
 /**
  * Розбиття тексту на частини для підсвітки збігу з пошуковим запитом.
  * Повертає сегменти замість готового HTML, щоб не вставляти рядки в DOM.
@@ -8,10 +10,10 @@ export type HighlightPart = {
 };
 
 export function splitByMatch(text: string, query: string): HighlightPart[] {
-  const needle = query.trim().toLocaleLowerCase('uk');
+  const needle = toSearchText(query.trim());
   if (needle === '') return [{ text, isMatch: false }];
 
-  const index = text.toLocaleLowerCase('uk').indexOf(needle);
+  const index = toSearchText(text).indexOf(needle);
   if (index === -1) return [{ text, isMatch: false }];
 
   const parts: HighlightPart[] = [];

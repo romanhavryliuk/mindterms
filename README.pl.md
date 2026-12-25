@@ -20,7 +20,7 @@ siły dowodów od 1 do 3, a artykuł wprost mówi, gdzie danych jest mało.
 | Tematów | 12 |
 | Zestawów według sytuacji życiowej | 6 |
 | Par, które się myli | 9 |
-| Odnośników do źródeł pierwotnych | 96 |
+| Odnośników do źródeł pierwotnych | 97 |
 | Języków | ukraiński, angielski, polski |
 
 Rozkład według siły dowodów: **33** pojęcia na mocnych podstawach, **13** częściowo

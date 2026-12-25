@@ -24,6 +24,20 @@ export function originalTerm(title: string, original: string): string | null {
   return title.trim().toLowerCase() === original.trim().toLowerCase() ? null : original;
 }
 
+/** Прямий, зворотний, лівий одинарний, модифікатор-апостроф, штрих і гравіс */
+const APOSTROPHE_VARIANTS = /['‘ʼ′`´]/g;
+const APOSTROPHE = '’';
+
+/**
+ * Спільна форма тексту для пошуку й підсвітки. У статтях стоїть типографський
+ * апостроф, а з клавіатури вводять прямий, тож зводимо всі варіанти до одного.
+ * Заміна посимвольна: довжина рядка не змінюється, і позиції збігу лишаються
+ * правильними для підсвітки в оригінальному тексті.
+ */
+export function toSearchText(value: string): string {
+  return value.toLocaleLowerCase('uk').replace(APOSTROPHE_VARIANTS, APOSTROPHE);
+}
+
 /** Обрізає визначення до картки, не ріжучи слово навпіл */
 export function truncate(text: string, maxLength: number): string {
   if (text.length <= maxLength) return text;
